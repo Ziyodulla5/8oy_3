@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Translator</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body class="min-h-screen bg-gray-100 flex items-center justify-center">
+
+    <form id="form" class="w-full max-w-3xl bg-white rounded-xl shadow-lg p-6 space-y-4">
+
+        <!-- Header -->
+        <div class="flex items-center justify-between border-b pb-3">
+            <h1 class="text-xl font-semibold text-gray-700">
+                <a href="./index.html">Translator</a>
+            </h1>
+
+            <select id="select" class="select select-bordered select-sm focus:outline-none">
+                <option value="uz">Uzbek</option>
+                <option value="ru">Russian</option>
+                <option value="en">English</option>
+            </select>
+        </div>
+
+        <!-- Textarea -->
+        <div class="relative">
+            <textarea id="input" rows="5" placeholder="Matn kiriting..."
+                class="w-full resize-none rounded-lg border border-gray-300 p-4 text-base focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+
+            <!-- Voice Button -->
+            <button id="btn"
+                class="absolute bottom-3 right-3 bg-blue-600 hover:bg-blue-700 text-white rounded-full w-12 h-12 flex items-center justify-center transition">
+                <i class="fa-solid fa-headset"></i>
+            </button>
+        </div>
+
+    </form>
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
